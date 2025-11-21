@@ -1,0 +1,52 @@
+{
+  "summary": {
+    "total_revenue": 152340.75,
+    "total_orders": 3289,
+    "active_users": 842,
+    "conversion_rate": 3.7
+  },
+  "daily": [
+    {
+      "date": "2025-11-01",
+      "revenue": 8000,
+      "orders": 160,
+      "active_users": 420
+    },
+    {
+      "date": "2025-11-02",
+      "revenue": 9200,
+      "orders": 178,
+      "active_users": 435
+    },
+    {
+      "date": "2025-11-03",
+      "revenue": 8700,
+      "orders": 171,
+      "active_users": 448
+    },
+    {
+      "date": "2025-11-04",
+      "revenue": 9950,
+      "orders": 190,
+      "active_users": 460
+    },
+    {
+      "date": "2025-11-05",
+      "revenue": 11200,
+      "orders": 210,
+      "active_users": 472
+    },
+    {
+      "date": "2025-11-06",
+      "revenue": 13000,
+      "orders": 240,
+      "active_users": 490
+    },
+    {
+      "date": "2025-11-07",
+      "revenue": 14500,
+      "orders": 260,
+      "active_users": 510
+    }
+  ]
+}

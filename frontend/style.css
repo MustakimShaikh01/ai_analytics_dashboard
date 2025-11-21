@@ -1,0 +1,194 @@
+body {
+  margin: 0;
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
+  background: #020617;
+  color: #e5e7eb;
+}
+
+.page {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+.topbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 12px 20px;
+  background: #0b1120;
+  border-bottom: 1px solid #1f2937;
+}
+
+.topbar h1 {
+  margin: 0;
+  font-size: 1.3rem;
+  color: #facc15;
+}
+
+.config label {
+  font-size: 0.85rem;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.config input {
+  padding: 4px 6px;
+  border-radius: 6px;
+  border: 1px solid #4b5563;
+  background: #020617;
+  color: #e5e7eb;
+}
+
+.main {
+  flex: 1;
+  display: grid;
+  grid-template-columns: minmax(0, 2fr) minmax(0, 1.2fr);
+  gap: 16px;
+  padding: 16px 20px;
+}
+
+@media (max-width: 900px) {
+  .main {
+    grid-template-columns: 1fr;
+  }
+}
+
+.left {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
+  gap: 12px;
+}
+
+.card {
+  background: #020617;
+  border-radius: 12px;
+  border: 1px solid #1f2937;
+  padding: 12px;
+}
+
+.card-title {
+  font-size: 0.8rem;
+  opacity: 0.8;
+  margin-bottom: 4px;
+}
+
+.card-value {
+  font-size: 1.4rem;
+  font-weight: 600;
+}
+
+.card-sub {
+  font-size: 0.75rem;
+  opacity: 0.8;
+  margin-top: 4px;
+}
+
+.table-wrapper {
+  background: #020617;
+  border-radius: 12px;
+  border: 1px solid #1f2937;
+  padding: 12px;
+}
+
+.table-wrapper h2 {
+  margin-top: 0;
+  font-size: 1rem;
+  margin-bottom: 8px;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.85rem;
+}
+
+th,
+td {
+  border-bottom: 1px solid #111827;
+  padding: 6px 4px;
+  text-align: left;
+}
+
+th {
+  font-weight: 500;
+  opacity: 0.8;
+}
+
+.right {
+  background: #020617;
+  border-radius: 12px;
+  border: 1px solid #1f2937;
+  padding: 12px;
+  display: flex;
+  flex-direction: column;
+}
+
+.right h2 {
+  margin-top: 0;
+  font-size: 1rem;
+  margin-bottom: 8px;
+}
+
+.chat-box {
+  flex: 1;
+  border-radius: 10px;
+  border: 1px solid #111827;
+  padding: 10px;
+  overflow-y: auto;
+  margin-bottom: 10px;
+  background: radial-gradient(circle at top left, #0f172a, #020617);
+}
+
+.chat-message {
+  margin-bottom: 8px;
+  font-size: 0.9rem;
+}
+
+.chat-message .meta {
+  font-size: 0.7rem;
+  opacity: 0.7;
+}
+
+.chat-message .bubble {
+  margin-top: 2px;
+}
+
+.chat-message.user .bubble {
+  text-align: right;
+}
+
+.chat-message.bot .bubble {
+  text-align: left;
+}
+
+.chat-form {
+  display: flex;
+  gap: 8px;
+}
+
+.chat-form input {
+  flex: 1;
+  padding: 8px 10px;
+  border-radius: 999px;
+  border: 1px solid #4b5563;
+  background: #020617;
+  color: #e5e7eb;
+}
+
+.chat-form button {
+  padding: 8px 16px;
+  border-radius: 999px;
+  border: none;
+  background: #22c55e;
+  color: #022c22;
+  font-weight: 600;
+  cursor: pointer;
+}
